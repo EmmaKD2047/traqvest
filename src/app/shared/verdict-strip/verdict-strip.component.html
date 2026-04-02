@@ -1,0 +1,7 @@
+<div class="verdict_strip_wrapper" [ngClass]="{ verdict_strip_wrapper: true, fairly_valued: verdict === 'fairly_valued', undervalued: verdict === 'undervalued', expensive: verdict === 'expensive' }">
+    <div [ngClass]="{ icon: true, fairly_valued: verdict === 'fairly_valued', undervalued: verdict === 'undervalued', expensive: verdict === 'expensive' }"></div>
+    <div class="texts">
+        <p [ngClass]="{ main_text: true, fairly_valued: verdict === 'fairly_valued', undervalued: verdict === 'undervalued', expensive: verdict === 'expensive' }">{{ mainText }}</p>
+        <p [ngClass]="{ supporting_text: true, fairly_valued: verdict === 'fairly_valued', undervalued: verdict === 'undervalued', expensive: verdict === 'expensive' }">{{ supportingText }}</p>
+    </div>
+</div>

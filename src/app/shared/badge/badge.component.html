@@ -1,0 +1,48 @@
+<div [ngClass]="{ badge_wrapper: true, active: active }">
+  <div class="dot_and_text">
+    @if (icon === "dot") {
+      <div
+        [ngClass]="{
+          dot: true,
+          blue: color === 'blue',
+          green: color === 'green',
+          purple: color === 'purple',
+          orange: color === 'orange',
+          red: color === 'red',
+          yellow: color === 'yellow'
+        }"
+      ></div>
+    }
+    <p [ngClass]="{ label: true, active: active }">{{ label }}</p>
+    @if (supportingText) {
+      <p [ngClass]="{ supporting_text: true, active: active }">
+        {{ supportingText }}
+      </p>
+    }
+  </div>
+  @if (closeButton) {
+    <svg
+      class="close_icon"
+      width="800px"
+      height="800px"
+      viewBox="0 0 48 48"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M8 8L40 40"
+        stroke="#6B7A99"
+        stroke-width="4"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+      <path
+        d="M8 40L40 8"
+        stroke="#6B7A99"
+        stroke-width="4"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+    </svg>
+  }
+</div>

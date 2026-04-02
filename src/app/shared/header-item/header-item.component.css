@@ -1,0 +1,23 @@
+.header_item_wrapper{
+    width: fit-content;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 1rem 0.875rem;
+    cursor: pointer;
+}
+
+.header_item_wrapper.active{
+    border-bottom: 2px solid #3B82F6;
+}
+
+.label{
+    color: #6B7A99;
+    font-size: 0.8125rem;
+}
+
+.label.active{
+    color: #FFFFFF;
+    font-weight: 600;
+}

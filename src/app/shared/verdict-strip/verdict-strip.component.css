@@ -1,0 +1,81 @@
+.verdict_strip_wrapper{
+    background: #0D1A0D;
+    border: 1px solid #166534;
+    border-radius: 8px;
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+    padding: 1rem;
+}
+
+.verdict_strip_wrapper.undervalued{
+    background: #0D1F0D;
+    border: 1px solid #166534;
+}
+
+.verdict_strip_wrapper.fairly_valued{
+    background: #1A1200;
+    border: 1px solid #78350F;
+}
+
+.verdict_strip_wrapper.expensive{
+    background: #1A0808;
+    border: 1px solid #7F1D1D;
+}
+
+.icon{
+    border-radius: 10rem;
+    width: 2.375rem;
+    height: 2.375rem;
+}
+
+.icon.undervalued{
+    background: #166534;
+}
+
+.icon.fairly_valued{
+    background: #78350F;
+}
+
+.icon.expensive{
+    background: #7F1D1D;
+}
+
+.texts{
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.main_text{
+    font-size: 0.9375rem;
+    font-weight: 500;
+}
+
+.main_text.undervalued{
+    color: #4ADE80;
+}
+
+.main_text.fairly_valued{
+    color: #FBBF24;
+}
+
+.main_text.expensive{
+    color: #F87171;
+}
+
+.supporting_text{
+    font-size: 0.75rem;
+}
+
+.supporting_text.undervalued{
+    color: #86EFAC;
+}
+
+.supporting_text.fairly_valued{
+    color: #FDE68A;
+}
+
+.supporting_text.expensive{
+    color: #FECACA;
+}

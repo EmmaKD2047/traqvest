@@ -1,0 +1,9 @@
+<button>
+    @if(iconLeading){
+        <img class="icon" [src]="iconLeading" alt="Leading Icon">
+    }
+    {{ label }}
+    @if(iconTrailing){
+        <img class="icon" [src]="iconTrailing" alt="Trailing Icon">
+    }
+</button>

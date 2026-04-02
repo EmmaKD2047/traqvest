@@ -1,0 +1,29 @@
+.input_field_wrapper{
+    /* width: 100%; */
+    padding: 0.5625rem 0.875rem;
+    border-radius: 0.625rem;
+    height: 2.625rem;
+    background: #141928;
+    border: 1px solid #1E2535;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+input{
+    background: transparent;
+    border: none;
+    color: #FFFFFF;
+    width: 100%;
+    font-family: "Montserrat", sans-serif;
+    font-size: 0.875rem;
+}
+
+input::placeholder{
+    color: #3A4560;
+    font-size: 0.875rem;
+}
+
+input:focus{
+    outline: none;
+}

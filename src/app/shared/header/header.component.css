@@ -1,0 +1,18 @@
+.header_wrapper{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #0B0F1A;
+    height: 3.25rem;
+    padding: 0 12rem;
+    border-bottom: 1px solid #1E2535;
+}
+
+
+.header_items{
+    display: flex;
+}
+
+.logo{
+    height: 2rem;
+}

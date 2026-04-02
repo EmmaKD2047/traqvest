@@ -1,0 +1,35 @@
+.toast_wrapper{
+    padding: 0.625rem 0.875rem;
+    border-radius: 0.625rem;
+    border: 1px solid #166534;
+    background: #0D1F0D;
+    display: flex;
+    gap: 0.5625rem;
+    align-items: center;
+}
+
+.icon{
+    width: 1.125rem;
+    height: 1.125rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #166534;
+    border-radius: 10px;
+}
+
+.icon
+
+.texts{
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.main_text{
+    font-size: 1rem;
+}
+
+.main_text.success{
+    color: #4ADE80;
+}

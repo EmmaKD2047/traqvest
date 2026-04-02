@@ -1,0 +1,106 @@
+<div class="compare_wrapper">
+  <div class="search_and_badges">
+    <div class="search">
+      <app-input-field placeholder="Add ticker..."></app-input-field>
+      <app-primary-button size="full" label="Add"></app-primary-button>
+      <app-outline-button label="Clear all"></app-outline-button>
+    </div>
+    <div class="badges">
+      <app-badge
+        [active]="true"
+        [icon]="'dot'"
+        [closeButton]="true"
+        label="DANGCEM"
+      ></app-badge>
+      <app-badge
+        [active]="false"
+        [icon]="'dot'"
+        [closeButton]="true"
+        label="MTNN"
+      ></app-badge>
+      <app-badge
+        [active]="false"
+        [icon]="'dot'"
+        [closeButton]="true"
+        label="GTCO"
+      ></app-badge>
+      <app-badge
+        [active]="false"
+        [icon]="'dot'"
+        [closeButton]="true"
+        label="AIRTELAFRI"
+      ></app-badge>
+      <app-badge
+        [active]="false"
+        [icon]="'dot'"
+        [closeButton]="true"
+        label="ZENITHBANK"
+      ></app-badge>
+    </div>
+  </div>
+
+  <div class="comparison_table">
+    <table>
+        <thead>
+            <tr class="header_row">
+                <th>
+                    <p>TICKER</p>
+                </th>
+                <th>
+                    <p>PRICE</p>
+                </th>
+                <th>
+                    <p>P/E</p>
+                </th>
+                <th>
+                    <p>P/B</p>
+                </th>
+                <th>
+                    <p>DIV YIELD</p>
+                </th>
+                <th>
+                    <p>MKT CAP</p>
+                </th>
+                <th>
+                    <p>UPSIDE</p>
+                </th>
+                <th>
+                    <p>VERDICT</p>
+                </th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr class="body_row">
+                <td>
+                    <p>DANGCEM</p>
+                </td>
+                <td>
+                    <p>DANGCEM</p>
+                </td>
+                <td>
+                    <p>DANGCEM</p>
+                </td>
+                <td>
+                    <p>DANGCEM</p>
+                </td>
+                <td>
+                    <p>DANGCEM</p>
+                </td>
+                <td>
+                    <p>DANGCEM</p>
+                </td>
+                <td>
+                    <p>DANGCEM</p>
+                </td>
+                <td>
+                    <p>DANGCEM</p>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+  </div>
+  <app-verdict-strip
+    mainText="Recommendation - DANGCEM wins"
+    supportingText="Trading ~9.5% below fair value"
+  ></app-verdict-strip>
+</div>

@@ -1,0 +1,49 @@
+.badge_wrapper {
+  border: 1px solid #1e2535;
+  border-radius: 5rem;
+  width: fit-content;
+  padding: 0.3125rem 0.75rem;
+  background: #141928;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.badge_wrapper.active{
+  background: #1D3461;
+  border: 1px solid #3B82F6;
+}
+
+.dot_and_text{
+  display: flex;
+  align-items: center;
+  gap: 0.2rem;
+}
+
+.dot{
+  width: 0.4375rem;
+  height: 0.4375rem;
+  border-radius: 1rem;
+}
+
+.dot.green{
+  background: #34D399;
+}
+
+.dot.purple{
+  background: #A78BFA;
+}
+
+p {
+  font-size: 0.75rem;
+  color: #6B7A99;
+}
+
+p.active{
+  color: #93C5FD;
+}
+
+.close_icon{
+  width: 0.8rem;
+  height: 0.8rem;
+}

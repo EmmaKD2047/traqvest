@@ -1,0 +1,28 @@
+button{
+    background: transparent;
+    color: #8896B3;
+    border: 1px solid #1E2535;
+    border-radius: 10px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.8125rem;
+    font-weight: 600;
+    height: 2.5rem;
+    padding: 0.625rem 0.875rem;
+    font-family: "Montserrat", sans-serif;
+}
+
+button:hover{
+    background: #1E2535;
+}
+
+/* button:active{
+    background: #93C5FD;
+} */
+
+.icon{
+    width: 1rem;
+    height: 1rem;
+}

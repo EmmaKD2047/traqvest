@@ -1,0 +1,9 @@
+<div class="metric_card_wrapper">
+  <p class="label">{{ label }}</p>
+  <div class="content">
+    <p [ngClass]="{ main_text: true, low: level === 'low', medium: level === 'medium', high: level === 'high' }">{{ mainText }}</p>
+    @if(subText) {
+      <p class="sub_text">{{ subText }}</p>
+    }
+  </div>
+</div>

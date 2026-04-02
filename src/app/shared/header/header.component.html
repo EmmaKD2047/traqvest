@@ -1,0 +1,25 @@
+<div class="header_wrapper">
+  <img src="assets/logo.svg" class="logo" alt="" />
+  <div class="header_items">
+    <app-header-item
+      label="Search"
+      [active]="activeItem === 'search'"
+      (click)="navigateToHeaderPages('search')"
+    ></app-header-item>
+    <app-header-item
+      label="Valuation"
+      [active]="activeItem === 'valuation'"
+      (click)="navigateToHeaderPages('valuation')"
+    ></app-header-item>
+    <app-header-item
+      label="Compare"
+      [active]="activeItem === 'compare'"
+      (click)="navigateToHeaderPages('compare')"
+    ></app-header-item>
+    <app-header-item
+      label="Watchlist"
+      [active]="activeItem === 'watchlist'"
+      (click)="navigateToHeaderPages('watchlist')"
+    ></app-header-item>
+  </div>
+</div>
